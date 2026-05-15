@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local runtime data
+*.sqlite3
+*.sqlite
+.data/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
